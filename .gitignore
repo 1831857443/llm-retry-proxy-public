@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.cn.example
+!.env.local.example
+key_pool*.csv*
+!key_pool.csv.example
+key_pool_sync.json
+.key_pool_sync.json
+*.key_pool_sync*.json
+
+# Local backups and snapshots may contain encrypted sessions, API keys or logs.
+_backup*/
+_before*/
+backup*/
+*.snapshot/
+
+# Logs & runtime data
+logs/
+logs.import/
+*.log
+*.jsonl
+*.jsonl.bak
+*.bak
+retry_log.jsonl.bak
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local tooling & AI tools
+.worktrees/
+.omo/
+.opencode/
+.codegraph/
+.playwright-mcp/
+.codegraph
+.zcode
